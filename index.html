@@ -1,1 +1,143 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Welcome to Shawn's personal portfolio and projects.">
+<title>SHAWN. | The Next Chapter</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#080d19;color:#f5f7ff;font-family:Arial,sans-serif;line-height:1.7}
+header{height:75px;display:flex;align-items:center;justify-content:space-between;padding:0 8%;position:sticky;top:0;background:#080d19ed;backdrop-filter:blur(15px);z-index:10;border-bottom:1px solid #ffffff12}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px;color:#78aaff}
+nav{display:flex;gap:25px;align-items:center}
+nav a{color:#c5cde0;text-decoration:none;font-size:14px}
+nav a:hover{color:#78aaff}
+button{cursor:pointer}
+#theme{background:transparent;border:1px solid #40577e;color:white;border-radius:9px;padding:8px}
+.hero{min-height:82vh;display:flex;flex-direction:column;justify-content:center;padding:90px 12%;background:radial-gradient(ellipse at 80% 40%,#173b70 0%,#080d19 58%)}
+.tag{color:#78aaff;font-size:12px;letter-spacing:4px;font-weight:bold}
+h1{font-size:clamp(55px,9vw,100px);line-height:1.04;margin:22px 0}
+h1 span{color:#78aaff}
+.hero p,.muted{color:#aab6cb;max-width:600px;font-size:17px}
+.btn{display:inline-block;margin-top:30px;padding:13px 24px;background:#397df5;color:white;text-decoration:none;border-radius:8px;font-weight:bold;transition:.2s}
+.btn:hover{background:#6096ff;transform:translateY(-2px)}
+section{padding:85px 12%}
+h2{font-size:38px;margin:12px 0}
+.muted{margin-bottom:35px}
+.dark{background:#0d1627}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{padding:26px;background:#111d32;border:1px solid #263956;border-radius:15px;transition:.25s}
+.card:hover{transform:translateY(-6px);border-color:#78aaff}
+.card h3{color:#8db5ff;margin-bottom:10px}
+.card p{color:#aab6cb;font-size:14px}
+.number{font-size:35px;margin-bottom:12px}
+.project{display:flex;flex-direction:column;min-height:210px}
+.project a{color:#83adff;text-decoration:none;margin-top:auto;padding-top:15px}
+.contact{text-align:center;background:radial-gradient(ellipse at center,#15315a,#080d19 70%)}
+footer{text-align:center;padding:35px;color:#8592a9;border-top:1px solid #263956;font-size:13px}
+body.light{background:#f2f5fb;color:#18243a}
+body.light header{background:#f2f5fbee}
+body.light nav a{color:#26334b}
+body.light .dark{background:#e5ecf8}
+body.light .card{background:white;border-color:#d0d9e8}
+body.light .card p,body.light .muted,body.light .hero p{color:#526078}
+body.light footer{border-color:#d0d9e8}
+body.light .contact{background:#e5ecf8}
+@media(max-width:650px){
+header{padding:0 5%;height:auto;min-height:75px;flex-wrap:wrap;gap:10px;padding-top:12px;padding-bottom:12px}
+nav{gap:12px;flex-wrap:wrap}
+nav a{font-size:12px}
+section{padding:65px 7%}
+.hero{padding:75px 7%}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">SHAWN.</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#interests">Interests</a>
+<button id="theme" onclick="toggleTheme()">☀️</button>
+</nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+<div class="tag">WELCOME TO MY WORLD</div>
+<h1>I'm Shawn.<br><span>The Next Chapter.</span></h1>
+<p>A personal space for ideas, creativity, projects, and everything I'm working toward. This is only the beginning.</p>
+<a class="btn" href="#projects">Explore My Projects →</a>
+</div>
+
+<section class="dark" id="about">
+<div class="tag">01 / ABOUT ME</div>
+<h2>My Story.</h2>
+<p class="muted">I'm Shawn, the owner of this website. I enjoy learning new things, exploring technology, following new ideas, and building toward the future. This website is where my journey comes together.</p>
+</section>
+
+<section id="projects">
+<div class="tag">02 / WHAT I'M BUILDING</div>
+<h2>My Projects.</h2>
+<p class="muted">A collection of ideas, experiments, and things I'm working on.</p>
+<div class="cards">
+<div class="card project">
+<div class="number">💻</div>
+<h3>Technology</h3>
+<p>Exploring websites, computers, and creative technology projects.</p>
+<a href="#contact">Coming Soon →</a>
+</div>
+<div class="card project">
+<div class="number">📈</div>
+<h3>Market Learning</h3>
+<p>Learning about stocks, businesses, and how financial markets work.</p>
+<a href="#contact">Coming Soon →</a>
+</div>
+<div class="card project">
+<div class="number">🎨</div>
+<h3>Creative Work</h3>
+<p>Designs, creative ideas, and projects made along the way.</p>
+<a href="#contact">Coming Soon →</a>
+</div>
+</div>
+</section>
+
+<section class="dark" id="interests">
+<div class="tag">03 / MY INTERESTS</div>
+<h2>Things I Enjoy.</h2>
+<div class="cards">
+<div class="card"><div class="number">🚀</div><h3>Technology</h3><p>Discovering new tools and ideas.</p></div>
+<div class="card"><div class="number">🏈</div><h3>Sports</h3><p>Competition, teamwork, and the game.</p></div>
+<div class="card"><div class="number">📊</div><h3>Investing</h3><p>Learning about markets and businesses.</p></div>
+<div class="card"><div class="number">🎯</div><h3>Goals</h3><p>Learning, improving, and looking ahead.</p></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="tag">04 / THE FUTURE</div>
+<h2>More Coming Soon.</h2>
+<p class="muted" style="margin:0 auto">This is just the beginning. New projects, new ideas, and new chapters are on the way.</p>
+<a class="btn" href="#home">Back to Top ↑</a>
+</section>
+</main>
+
+<footer>
+<p>© 2026 SHAWN. All rights reserved.</p>
+<p>THE NEXT CHAPTER STARTS HERE.</p>
+</footer>
+
+<script>
+function toggleTheme(){
+document.body.classList.toggle('light');
+document.getElementById('theme').textContent=
+document.body.classList.contains('light')?'🌙':'☀️';
+}
+</script>
+</body>
+</html>
+
