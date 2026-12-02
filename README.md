@@ -5,7 +5,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shawn | The Next Chapter</title>
+<title>SHAWNSALVERSON.COM | The Next Chapter</title>
 <style>
 * { box-sizing:border-box; margin:0; padding:0; }
 html { scroll-behavior:smooth; }
