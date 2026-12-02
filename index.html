@@ -95,6 +95,13 @@ section{padding:65px 7%}
 <div class="tag">WELCOME TO MY WORLD</div>
 <h1>I'm Shawn.<br><span>The Next Chapter.</span></h1>
 <p>A personal space for ideas, creativity, projects, and everything I'm working toward. This is only the beginning.</p>
+  
+<div class="clock-box">
+  <div class="tag">YOUR LOCAL TIME</div>
+  <div class="clock-time" id="clock">00:00:00</div>
+  <div class="clock-date" id="date">Loading date...</div>
+</div>
+
 <a class="btn" href="#projects">Explore My Projects →</a>
 </div>
 
@@ -160,7 +167,24 @@ document.body.classList.toggle('light');
 document.getElementById('theme').textContent=
 document.body.classList.contains('light')?'🌙':'☀️';
 }
-</script>
+</script 
+function updateClock() {
+  const now = new Date();
+
+  document.getElementById("clock").textContent =
+    now.toLocaleTimeString();
+
+  document.getElementById("date").textContent =
+    now.toLocaleDateString(undefined, {
+      weekday: "long",
+      year: "numeric",
+      month: "long",
+      day: "numeric"
+    });
+}
+
+updateClock();
+setInterval(updateClock, 1000);>
 </body>
 </html>
 
